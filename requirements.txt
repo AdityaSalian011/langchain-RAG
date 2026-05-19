@@ -1,0 +1,36 @@
+# LangChain Core
+langchain
+langchain-core
+
+# OpenAI Integration
+langchain-openai
+openai
+
+# Anthropic Integration
+langchain-anthropic
+
+# Google Gemini (PaLM) Integration
+langchain-google-genai
+google-generativeai
+
+# Groq Integration
+langchain-groq
+
+# Community Version
+langchain-community
+
+# Experimental Modules
+langchain-experimental
+
+# Environment Variable Management
+python-dotenv
+
+# Machine Learning Utilities
+numpy
+scikit-learn
+
+# UI Utilities
+streamlit
+
+# Notebook 
+notebook
